@@ -1,0 +1,78 @@
+/* Sidebar Links */
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:white;
+    display:block;
+}
+
+/* Form */
+
+.form-box{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.row{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.input-box{
+    flex:1;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.buttons button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.save{
+    background:#28a745;
+}
+
+.reset{
+    background:#6c757d;
+}
+
+.update{
+    background:#007bff;
+}
+
+.delete{
+    background:#dc3545;
+}
+
+.buttons button:hover{
+    opacity:.9;
+}
